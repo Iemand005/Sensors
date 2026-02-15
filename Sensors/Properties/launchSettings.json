@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Sensors": {
+      "commandName": "MsixPackage"
+    }
+  }
+}
